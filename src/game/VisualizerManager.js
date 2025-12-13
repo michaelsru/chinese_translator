@@ -37,13 +37,13 @@ export class VisualizerManager {
 
         const zh = document.createElement('div');
         zh.innerText = text;
-        zh.style.fontSize = '32px';
+        zh.style.fontSize = 'clamp(16px, 2.5vw, 32px)';
         zh.style.fontWeight = 'bold';
         zh.style.color = isInterim ? '#ffff00' : '#00ff88';
 
         const en = document.createElement('div');
         en.innerText = translation;
-        en.style.fontSize = '32px';
+        en.style.fontSize = 'clamp(16px, 2.5vw, 32px)';
         en.style.color = '#cccccc';
 
         div.appendChild(zh);
